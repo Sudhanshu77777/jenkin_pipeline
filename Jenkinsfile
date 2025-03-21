@@ -7,7 +7,7 @@ pipeline {
             steps {
                 script {
                     echo 'Building the code...'
-                    sh 'mvn clean package' // Using Maven to build the code
+                    sh 'mvn clean package' 
                 }
             }
         }
