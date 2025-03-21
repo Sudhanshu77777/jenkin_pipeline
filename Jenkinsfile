@@ -26,7 +26,7 @@ pipeline {
                     emailext (
                         subject: 'Unit and Integration Tests - SUCCESS',
                         body: 'Unit and Integration Tests completed successfully. Logs are attached.',
-                        to: 'your-email@example.com',
+                        to: 'rajpoot00113@gmail.com.com',
                         attachmentsPattern: '**/target/surefire-reports/*.txt'
                     )
                 }
@@ -34,7 +34,7 @@ pipeline {
                     emailext (
                         subject: 'Unit and Integration Tests - FAILURE',
                         body: 'Unit and Integration Tests failed. Logs are attached.',
-                        to: 'your-email@example.com',
+                        to: 'rajpoot00113@gmail.com',
                         attachmentsPattern: '**/target/surefire-reports/*.txt'
                     )
                 }
@@ -64,7 +64,7 @@ pipeline {
                     emailext (
                         subject: 'Security Scan - SUCCESS',
                         body: 'Security Scan completed successfully. Logs are attached.',
-                        to: 'your-email@example.com',
+                        to: 'rajpoot00113@gmail.com.com',
                         attachmentsPattern: '**/target/dependency-check-report.html'
                     )
                 }
@@ -72,7 +72,7 @@ pipeline {
                     emailext (
                         subject: 'Security Scan - FAILURE',
                         body: 'Security Scan failed. Logs are attached.',
-                        to: 'your-email@example.com',
+                        to: 'rajpoot00113@gmail.com.com',
                         attachmentsPattern: '**/target/dependency-check-report.html'
                     )
                 }
